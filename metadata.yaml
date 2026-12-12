@@ -1,0 +1,5 @@
+homepage: "https://gladnod.cc"
+documentation: "https://gladnod.cc/docs/gtm"
+versions:
+  - sha: 0ffb16750f8d4261fd2b4fa1d0a0464d71d57c54
+    changeNotes: Initial release.
